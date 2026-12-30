@@ -17,18 +17,18 @@ Michoacana de San Nicolás de Hidalgo (UMSNH).
 ##  Prácticas realizadas
 
 | N.º | Actividad | Estado |
-|-----|-----------|--------|
-| 01 | Corrección de código según PEP 8 | ✅ |
-| 02 | Corrección de errores de indentación | ✅ |
-| 03 | Uso de print() e input() | ✅ |
-| 04 | Mostrar fecha | ✅ |
-| 05 | Variables y tipos de datos | ✅ |
-| 06 | Entrada de datos y suma | ✅ |
-| 07 | Conversión de segundos | ✅ |
-| 08 | Calculadora de IMC | ✅ |
-| 09 | Uso de len() y upper() | ✅ |
-| 10 | Ticket de compra | ✅ |
-| 11 | Manipulación de nombres | ✅ |
+|-----|-----------|:------:|
+| 01 | [Corrección de código según PEP 8](practica_01_correccion_pep8.py) | ✅ |
+| 02 | [Corrección de errores de indentación](practica_02_correccion_indentation_error.py) | ✅ |
+| 03 | [Uso de print() e input()](practica_03_print_input.py) | ✅ |
+| 04 | [Mostrar fecha](practica_04_mostrar_fecha.py) | ✅ |
+| 05 | [Variables y tipos de datos](practica_05_variables_y_type.py) | ✅ |
+| 06 | [Entrada de datos y suma](practica_06_input_suma.py) | ✅ |
+| 07 | [Conversión de segundos](practica_07_conversion_segundos.py) | ✅ |
+| 08 | [Calculadora de IMC](practica_08_calculadora_imc.py) | ✅ |
+| 09 | [Uso de len() y upper()](practica_09_uso_len_y_upper.py) | ✅ |
+| 10 | [Ticket de compra](practica_10_ticket_de_compra.py) | ✅ |
+| 11 | [Manipulación de nombres](practica_11_nombre.py) | ✅ |
 
 ##  Tecnologías
 
