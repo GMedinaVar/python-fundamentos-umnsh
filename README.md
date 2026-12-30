@@ -19,7 +19,7 @@ Michoacana de San Nicolás de Hidalgo (UMSNH).
 | N.º | Actividad | Estado |
 |-----|-----------|:------:|
 | 01 | [Corrección de código según PEP 8](practica_01_correccion_pep8.py) | ✅ |
-| 02 | [Corrección de errores de indentación](practica_02_correccion_indentation_error.py) | ✅ |
+| 02 | [Corrección de errores de indentación](practica_02_correccion_indentation.py) | ✅ |
 | 03 | [Uso de print() e input()](practica_03_print_input.py) | ✅ |
 | 04 | [Mostrar fecha](practica_04_mostrar_fecha.py) | ✅ |
 | 05 | [Variables y tipos de datos](practica_05_variables_y_type.py) | ✅ |
